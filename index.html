@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b78">
+<title>PowerPulse | Neighbourhood Electricity</title>
+<style>
+:root{--navy:#123b78;--blue:#1769d2;--sky:#eaf3ff;--ink:#17243a;--muted:#68778d;--line:#e4eaf2;--bg:#f4f7fb;--white:#fff;--green:#16845b;--orange:#c66a12;--red:#c43d4b;--shadow:0 10px 28px rgba(23,53,95,.09)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1100px;margin:auto;padding:0 16px 40px}.hero{margin:0 -16px 22px;padding:28px max(20px,calc((100vw - 1068px)/2));background:linear-gradient(125deg,#102d60,#1769d2 68%,#45a1ed);color:white;border-radius:0 0 28px 28px;box-shadow:var(--shadow)}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:#ffffff24;display:grid;place-items:center;font-size:27px}.brand h1{font-size:24px;margin:0;letter-spacing:.5px}.tag{font-size:12px;opacity:.85;letter-spacing:1.6px;text-transform:uppercase}.hero p{margin:18px 0 0;max-width:650px;font-size:15px;line-height:1.5;color:#e8f2ff}.hero-foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.pill{padding:8px 12px;border:1px solid #ffffff50;border-radius:30px;font-size:12px;background:#ffffff12}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 20px}.stat,.panel,.report{background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.stat{padding:16px}.stat .num{font-size:27px;font-weight:800;color:var(--navy)}.stat .lbl{font-size:12px;color:var(--muted);margin-top:4px}.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:start}.panel{padding:20px;margin-bottom:18px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px}.section-head h2{font-size:18px;margin:0}.sub{font-size:12px;color:var(--muted);margin-top:4px}.types{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.type{border:1.5px solid var(--line);border-radius:13px;background:white;padding:12px;text-align:left;display:flex;gap:10px;align-items:center;min-height:70px;transition:.15s}.type:hover{border-color:#91b9ed;background:#f8fbff}.type.active{border-color:var(--blue);background:var(--sky);box-shadow:0 0 0 2px #1769d21a}.type .emoji{font-size:23px}.type strong{display:block;font-size:13px}.type small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.field{margin-top:14px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid #d8e0eb;border-radius:11px;padding:12px 13px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769d21a}.field textarea{min-height:82px;resize:vertical}.hint{font-size:11px;color:var(--muted);margin-top:6px}.photo-preview{display:none;margin-top:9px;max-width:150px;border-radius:12px;border:1px solid var(--line)}.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:750}.primary{background:var(--blue);color:white;width:100%;margin-top:16px}.primary:hover{background:#1058b5}.secondary{background:#edf4ff;color:var(--navy)}.danger{background:#fff0f1;color:var(--red)}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.toolbar button{padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:12px;font-weight:700}.toolbar button.active{background:var(--sky);border-color:#a8c9f2;color:var(--navy)}.reports{display:grid;gap:10px}.report{padding:14px;box-shadow:none}.report-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.report-title{font-weight:800;font-size:14px}.report-meta{font-size:11px;color:var(--muted);margin-top:5px;line-height:1.5}.status{white-space:nowrap;border-radius:30px;padding:5px 8px;font-size:10px;font-weight:800;background:#eef3fa;color:#52647b}.status.outage,.status.continuing{background:#fff0e5;color:#a6530b}.status.restored{background:#e8f7ef;color:#16734e}.status.repair{background:#eaf2ff;color:#1956a0}.report-desc{font-size:13px;line-height:1.5;margin:10px 0 0;color:#45536a}.report img{max-width:100%;max-height:170px;object-fit:cover;border-radius:10px;margin-top:10px}.empty{border:1px dashed #cbd6e4;border-radius:14px;padding:25px 15px;text-align:center;color:var(--muted);font-size:13px}.empty b{display:block;color:var(--ink);margin-bottom:5px}.admin-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}.admin-box{background:#f6f9fd;border-radius:13px;padding:14px}.admin-box strong{font-size:22px;color:var(--navy);display:block}.admin-box span{font-size:11px;color:var(--muted)}.notice{background:#fff8e9;border:1px solid #f2dfb5;color:#78521b;border-radius:13px;padding:13px;font-size:12px;line-height:1.55;margin-top:18px}.footer{text-align:center;color:#8a96a8;font-size:11px;padding:10px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#17243a;color:#fff;padding:12px 18px;border-radius:30px;font-size:13px;box-shadow:var(--shadow);display:none;z-index:5;max-width:90%;text-align:center}.required{color:var(--red)}@media(max-width:760px){.layout{grid-template-columns:1fr}.hero{padding-top:23px;padding-bottom:24px}.stats{gap:8px}.stat{padding:12px}.stat .num{font-size:23px}.panel{padding:16px}.section-head h2{font-size:17px}}@media(max-width:390px){.types{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="brand"><div class="logo">⚡</div><div><div class="tag">Your Area. Your Power.</div><h1>POWERPULSE</h1></div></div>
+ <p>Report electricity issues, share power updates, and request electrical repairs in your neighbourhood.</p>
+ <div class="hero-foot"><span class="pill">📍 Neighbourhood updates</span><span class="pill">🛠️ Repair requests</span><span class="pill">📊 Local dashboard</span></div>
+</header>
+<main class="app">
+ <section class="stats">
+  <div class="stat"><div class="num" id="totalCount">0</div><div class="lbl">TOTAL REPORTS</div></div>
+  <div class="stat"><div class="num" id="outageCount">0</div><div class="lbl">Power updates</div></div>
+  <div class="stat"><div class="num" id="repairCount">0</div><div class="lbl">Repair requests</div></div>
+ </section>
+ <div class="layout">
+  <section class="panel">
+   <div class="section-head"><div><h2>⚡ What Would You Like to Report?</h2><div class="sub">Select a report type to get started</div></div></div>
+   <div class="types" id="typeChoices">
+    <button class="type" data-type="outage"><span class="emoji">🌑</span><span><strong>Power Outage</strong><small>No electricity in my area</small></span></button>
+    <button class="type" data-type="restored"><span class="emoji">💡</span><span><strong>Power Restored</strong><small>Electricity has been restored</small></span></button>
+    <button class="type" data-type="continuing"><span class="emoji">⏳</span><span><strong>Still No Power</strong><small>Power is still unavailable</small></span></button>
+    <button class="type" data-type="repair"><span class="emoji">🔧</span><span><strong>Electrical Repair</strong><small>Request an electrical repair</small></span></button>
+    <button class="type" data-type="socket"><span class="emoji">🔌</span><span><strong>Broken Socket</strong><small>Damaged socket or plug point</small></span></button>
+    <button class="type" data-type="switch"><span class="emoji">🎚️</span><span><strong>Broken Switch</strong><small>Damaged switch or switchboard</small></span></button>
+    <button class="type" data-type="wiring"><span class="emoji">🧰</span><span><strong>Wiring Problem</strong><small>Wiring or fuse issue</small></span></button>
+    <button class="type" data-type="streetlight"><span class="emoji">🏙️</span><span><strong>Street Light</strong><small>Street light is not working</small></span></button>
+   </div>
+   <form id="reportForm">
+    <div class="field"><label for="area">Area / Neighbourhood <span class="required">*</span></label><input id="area" required maxlength="90" placeholder="e.g. Model Town, Hisar"></div>
+    <div class="field"><label for="landmark">Street / Landmark (optional)</label><input id="landmark" maxlength="100" placeholder="Street, block, or nearby landmark"></div>
+    <div class="field"><label for="description">Describe the issue (optional)</label><textarea id="description" maxlength="500" placeholder="Add any useful details about the issue..."></textarea></div>
+    <div class="field"><label for="photo">📷 Attach a photo (optional)</label><input id="photo" type="file" accept="image/*"><div class="hint">The photo will be stored on this device.</div><img id="photoPreview" class="photo-preview" alt="Photo preview"></div>
+    <button class="btn primary" type="submit">Submit Report →</button>
+    <div class="hint" style="text-align:center">Your report will be saved in this browser on this device.</div>
+   </form>
+  </section>
+  <div>
+   <section class="panel">
+    <div class="section-head"><div><h2>📋 Neighbourhood Reports</h2><div class="sub">Reports submitted on this device</div></div></div>
+    <div class="toolbar" style="margin-bottom:13px">
+     <button class="active" data-filter="all">All</button><button data-filter="power">Power updates</button><button data-filter="repair">Repair requests</button>
+    </div>
+    <div class="reports" id="reportList"><div class="empty"><b>No reports yet</b>Be the first to share a neighbourhood update.</div></div>
+   </section>
+   <section class="panel">
+    <div class="section-head"><div><h2>🛡️ Admin Dashboard</h2><div class="sub">A local overview of reports on this device</div></div></div>
+    <div class="admin-grid">
+     <div class="admin-box"><strong id="adminOutages">0</strong><span>POWER OUTAGES</span></div>
+     <div class="admin-box"><strong id="adminRepairs">0</strong><span>REPAIR REQUESTS</span></div>
+    </div>
+    <div class="toolbar">
+     <button id="exportCsv">⬇ Export CSV</button><button id="exportJson">⬇ Backup JSON</button><button id="clearReports" class="danger">Clear reports</button>
+    </div>
+    <div class="hint">CSV files can be opened in spreadsheet software. JSON is a backup of your reports.</div>
+   </section>
+  </div>
+ </div>
+ <div class="notice"><b>Important Notice:</b> This is an offline PowerPulse demo/prototype. Reports are stored only in this browser on this device. They are not automatically shared with neighbours, sent to the electricity department, or assigned to an electrician. Live sharing, real location services, notifications, user accounts, and official complaint routing require a secure online server/backend and deployment. Stay away from exposed wires or electrical hazards and contact your electricity provider or emergency services.</div>
+ <div class="footer">POWERPULSE • Neighbourhood Electricity • Demo version</div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+(()=>{
+const KEY='powerpulse_reports_v1';
+const types={
+ outage:{name:'Power Outage',emoji:'🌑',group:'power',status:'outage',label:'Power outage'},
+ restored:{name:'Power Restored',emoji:'💡',group:'power',status:'restored',label:'Power restored'},
+ continuing:{name:'Still No Power',emoji:'⏳',group:'power',status:'continuing',label:'Still no power'},
+ repair:{name:'Electrical Repair',emoji:'🔧',group:'repair',status:'repair',label:'Repair request'},
+ socket:{name:'Broken Socket',emoji:'🔌',group:'repair',status:'repair',label:'Broken socket'},
+ switch:{name:'Broken Switch',emoji:'🎚️',group:'repair',status:'repair',label:'Broken switch'},
+ wiring:{name:'Wiring Problem',emoji:'🧰',group:'repair',status:'repair',label:'Wiring problem'},
+ streetlight:{name:'Street Light',emoji:'🏙️',group:'repair',status:'repair',label:'Street light'}
+};
+let selected='',filter='all',photoData='';
+const $=id=>document.getElementById(id);
+const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function getReports(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
+function saveReports(a){localStorage.setItem(KEY,JSON.stringify(a))}
+function toast(msg){$('toast').textContent=msg;$('toast').style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').style.display='none',2600)}
+function choose(type){selected=type;document.querySelectorAll('.type').forEach(b=>b.classList.toggle('active',b.dataset.type===type))}
+document.querySelectorAll('.type').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.type)));
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}));
+$('photo').addEventListener('change',e=>{const f=e.target.files[0];if(!f){photoData='';$('photoPreview').style.display='none';return}if(!f.type.startsWith('image/')){toast('Please choose an image file.');e.target.value='';return}if(f.size>1200000){toast('Please choose an image smaller than 1.2 MB.');e.target.value='';return}const reader=new FileReader();reader.onload=()=>{photoData=reader.result;$('photoPreview').src=photoData;$('photoPreview').style.display='block'};reader.readAsDataURL(f)});
+$('reportForm').addEventListener('submit',e=>{e.preventDefault();if(!selected){toast('Please select a report type first.');return}const area=$('area').value.trim();if(!area){$('area').focus();return}const t=types[selected];const reports=getReports();reports.unshift({id:Date.now(),type:selected,title:t.name,group:t.group,status:t.status,area,landmark:$('landmark').value.trim(),description:$('description').value.trim(),photo:photoData,date:new Date().toISOString()});try{saveReports(reports)}catch(err){toast('Storage is full. Remove the photo and try again.');return}$('reportForm').reset();photoData='';$('photoPreview').style.display='none';choose('');render();toast('Your report has been saved on this device.')});
+function render(){const all=getReports();const shown=all.filter(r=>filter==='all'||r.group===filter);$('totalCount').textContent=all.length;$('outageCount').textContent=all.filter(r=>r.group==='power').length;$('repairCount').textContent=all.filter(r=>r.group==='repair').length;$('adminOutages').textContent=all.filter(r=>r.type==='outage'||r.type==='continuing').length;$('adminRepairs').textContent=all.filter(r=>r.group==='repair').length;
+if(!shown.length){$('reportList').innerHTML='<div class="empty"><b>No reports yet</b>Use the form above to share a neighbourhood update.</div>';return}
+$('reportList').innerHTML=shown.map(r=>{const t=types[r.type]||types.repair;const date=new Date(r.date);const when=isNaN(date)?'':date.toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'});return `<article class="report"><div class="report-top"><div><div class="report-title">${t.emoji} ${escapeHtml(r.title||t.name)}</div><div class="report-meta">📍 ${escapeHtml(r.area)}${r.landmark?' • '+escapeHtml(r.landmark):''}<br>🕒 ${escapeHtml(when)}</div></div><span class="status ${t.status}">${escapeHtml(t.label)}</span></div>${r.description?`<p class="report-desc">${escapeHtml(r.description)}</p>`:''}${r.photo?`<img src="${r.photo}" alt="Attached report photo">`:''}</article>`}).join('')}
+$('exportCsv').addEventListener('click',()=>{const a=getReports();if(!a.length){toast('There are no reports to export.');return}const cols=['Date','Type','Area','Street/Landmark','Description'];const rows=a.map(r=>[r.date,r.title,r.area,r.landmark,r.description]);const csv=[cols,...rows].map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');download('\ufeff'+csv,'powerpulse-reports.csv','text/csv;charset=utf-8;')});
+$('exportJson').addEventListener('click',()=>{const a=getReports();if(!a.length){toast('There are no reports to back up.');return}download(JSON.stringify({app:'PowerPulse',exportedAt:new Date().toISOString(),reports:a},null,2),'powerpulse-backup.json','application/json')});
+function download(data,name,type){const blob=new Blob([data],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);toast('Your file download has started.')}
+$('clearReports').addEventListener('click',()=>{if(!getReports().length){toast('There are no reports to clear.');return}if(confirm('Are you sure you want to permanently delete all PowerPulse reports from this browser?')){localStorage.removeItem(KEY);render();toast('Reports have been cleared from this device.')}});
+render();
+})();
+</script>
+</body>
+</html>
